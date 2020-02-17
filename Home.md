@@ -3,7 +3,7 @@
 
 ## NumberSeparator :
 1. ### Call :
-new [NumberFormatter](https://github.com/WarzouMc/NumberFormatter/wiki/_new#-numberformatter).NumberSeparator()
+new [NumberFormatter](https://github.com/WarzouMc/NumberFormatter/wiki#numberformatter).NumberSeparator()
 
 2. ### Constructor :
 public NumberSeparator() 
