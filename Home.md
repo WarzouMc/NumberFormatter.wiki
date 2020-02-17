@@ -1,23 +1,17 @@
 # NumberFormatter
 
+## [NumberSeparator](https://github.com/WarzouMc/NumberFormatter/wiki/NumberSeparator) :
+1. [Call](https://github.com/WarzouMc/NumberFormatter/wiki/NumberSeparator#call-)
+2. [Constructor](https://github.com/WarzouMc/NumberFormatter/wiki/NumberSeparator#constructo-)
+3. [Method](https://github.com/WarzouMc/NumberFormatter/wiki/NumberSeparator#method-)
 
-## NumberSeparator :
-1. ### Call :
-new NumberFormatter.NumberSeparator()
+## [LanguageFormatter](https://github.com/WarzouMc/NumberFormatter/wiki/LanguageFormatter) :
+1. [Call](https://github.com/WarzouMc/NumberFormatter/wiki/LanguageFormatter#call-)
+2. [Constructor](https://github.com/WarzouMc/NumberFormatter/wiki/LanguageFormatter#constructo-)
+3. [Method](https://github.com/WarzouMc/NumberFormatter/wiki/LanguageFormatter#method-)
 
-2. ### Constructor :
-public NumberSeparator() 
->  Call the class with default separator character (' ')
 
-public NumberSeparator(char separator) 
->  Call the class with custom separator character
-
-3. ### Method :
-transformer(int integer) -> transforme an integer
-
-  > -> 48166 : 48 166
-
-transformer(long llong) -> transforme a long
-
-  > -> 1561618692151961 : 1 561 618 692 151 961
-
+## [WritingFormat](https://github.com/WarzouMc/NumberFormatter/wiki/WritingFormat) :
+1. [Call](https://github.com/WarzouMc/NumberFormatter/wiki/WritingFormat#call-)
+2. [Constructor](https://github.com/WarzouMc/NumberFormatter/wiki/WritingFormat#constructo-)
+3. [Method](https://github.com/WarzouMc/NumberFormatter/wiki/WritingFormat#method-)
