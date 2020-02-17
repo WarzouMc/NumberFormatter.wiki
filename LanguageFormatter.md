@@ -4,10 +4,10 @@ NumberFormatter.LanguageFormatter
 
 2. ## Constructor :
 public LanguageFormatter.FRENCH 
->  Call the class with French number marks
+>  Call the class with French numbers mark
 
 public LanguageFormatter.USA
->  Call the class with custom USA number marks
+>  Call the class with custom USA numbers mark
 
 3. ## Method :
 LanguageFormatter setPointChar(char pointChar) 
