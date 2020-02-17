@@ -1,1 +1,1 @@
-# [NumberFormatter](https://github.com/WarzouMc/NumberFormatter/wiki#numberformatter)
+## [NumberFormatter](https://github.com/WarzouMc/NumberFormatter/wiki#numberformatter)
